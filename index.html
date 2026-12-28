@@ -13,8 +13,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
-      rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+    rel="stylesheet"
     />
 
     <link rel="stylesheet" href="css/styles.css" />
@@ -26,9 +26,7 @@
     <!-- Header / Nav -->
     <header class="header" data-header>
       <div class="container header__inner">
-        <a class="logo" href="#top" aria-label="Sarah Chen home">
-          <span class="logo__name">Maria Alnaser</span>
-        </a>
+        <a href="index.html" class="site-logo">MARIA ALNASER</a>
 
         <nav class="nav" aria-label="Primary">
           <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navMenu">
@@ -48,37 +46,94 @@
 
     <main id="main">
       <!-- HERO -->
-      <section class="hero" id="top">
-        <div class="container hero__grid">
-          <div class="hero__content">
-            <p class="kicker">UX/UI DESIGNER</p>
-            <h1 class="hero__title">Designing with real user insight <br /></h1>
-            <p class="hero__subtitle">
-              I create research-driven digital products grounded in user behavior from discovery to interface design.
-            </p>
+      
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="container hero__grid">
 
-            <div class="hero__actions">
-              <a class="btn btn--primary" href="#work">
-                View My Work
-                <span class="btn__icon" aria-hidden="true">→</span>
-              </a>
-              <a class="btn btn--outline" href="#contact">Get in Touch</a>
-            </div>
-          </div>
+    <!-- LEFT -->
+    <div class="hero__content">
 
-          <div class="hero__visual" aria-hidden="true">
-            <div class="avatar">
-              <div class="avatar__ring"></div>
-              <div class="avatar__inner">
-                <div class="avatar__head"></div>
-                <div class="avatar__body"></div>
-              </div>
-            </div>
-            <div class="blob blob--small"></div>
-          </div>
+      <div class="hero__kicker-row">
+        <p class="kicker">UX/UI · INTERACTION DESIGNER</p>
+        <span class="hero__kicker-line"></span>
+      </div>
+
+      <h1 class="hero__title">
+        Designing with
+        <span>real user insights</span><i>.</i>
+      </h1>
+
+      <p class="hero__subtitle">
+        Turning research and ideas into digital products through thoughtful UX, interaction design and visual execution.
+      </p>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#work">
+          View My Work
+          <span class="btn__icon" aria-hidden="true">→</span>
+        </a>
+
+        <a class="btn btn--outline" href="#contact">
+          Get in Touch
+        </a>
+      </div>
+
+      <!-- Small design values -->
+      <div class="hero__values">
+
+        <div class="hero__value">
+          <span class="hero__value-icon">▥</span>
+          <span>User Research</span>
         </div>
-      </section>
 
+        <span class="hero__value-divider"></span>
+
+        <div class="hero__value">
+          <span class="hero__value-icon">♡</span>
+          <span>Interaction Design</span>
+        </div>
+
+        <span class="hero__value-divider"></span>
+
+        <div class="hero__value">
+          <span class="hero__value-icon">◎</span>
+          <span>Prototyping</span>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT -->
+    <div class="hero__visual">
+
+      <!-- faint M in background -->
+
+
+      <!-- background shape -->
+      <div class="hero__organic-shape" aria-hidden="true"></div>
+
+      <!-- decorative outline -->
+      <div class="hero__orbit" aria-hidden="true"></div>
+
+      <!-- portrait -->
+      <div class="avatar">
+      
+        <div class="avatar__inner">
+          <img
+            src="Img/portfolio_img.png"
+            alt="Portrait of Maria Alnaser"
+            class="avatar__photo"
+          >
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
       <!-- WORK -->
       <section class="section" id="work">
         <div class="container">
@@ -90,29 +145,25 @@
           <div class="cards">
             <!-- Card 1 -->
             <article class="card">
-              <a class="card__thumb card__thumb--light" href="#" aria-label="View FinFlow case study">
-                <!-- Thumbnail is built with CSS blocks for the same "mock" style -->
-                <div class="thumb-ui">
-                  <div class="thumb-ui__top"></div>
-                  <div class="thumb-ui__grid">
-                    <div class="thumb-ui__left">
-                      <div class="thumb-ui__circle"></div>
-                    </div>
-                    <div class="thumb-ui__right">
-                      <div class="thumb-ui__bar"></div>
-                      <div class="thumb-ui__bar"></div>
-                    </div>
-                  </div>
-                </div>
-              </a>
+              <a class="card__thumb card__thumb--light"
+   href="casestudy1.html"
+   aria-label="View SVEN case study">
+
+  <img
+    src="Img/sven-hero.png"
+    alt="SVEN strength testing application"
+    class="card__project-image"
+  >
+
+</a>
 
               <div class="card__body">
                 <p class="meta">CLIENT PROJECT</p>
-                <h3 class="card__title">SVEN – Strength Testing Application</h3>
+                <h3 class="card__title">SVEN – Strength Testing App</h3>
                 <p class="card__text">
                   Designing an intuitive application for conducting, managing, and analyzing strength tests in collaboration with a real client and a web development team.
                 </p>
-                <a class="link" href="casestudie1.html">
+                <a class="link" href="casestudy1.html">
                   View Case Study <span aria-hidden="true">→</span>
                 </a>
               </div>
@@ -120,27 +171,24 @@
 
             <!-- Card 2 -->
             <article class="card">
-              <a class="card__thumb card__thumb--navy" href="#" aria-label="View MediCare case study">
-                <div class="thumb-ui thumb-ui--dark">
-                  <div class="thumb-ui__tiles">
-                    <div class="thumb-ui__tile"></div>
-                    <div class="thumb-ui__tile"></div>
-                  </div>
-                  <div class="thumb-ui__panel">
-                    <div class="thumb-ui__lines"></div>
-                  </div>
-                  <div class="thumb-ui__dot"></div>
-                </div>
-              </a>
+              <a class="card__thumb card__thumb--light"
+              href="casestudy2.html"
+              aria-label="View SVEN case study">
+           
 
+              <div class="project-image">
+                <img src="Img/casestudy2_.png" alt="Wellbeing Mode">
+              </div>
+            
+           
+           </a>
               <div class="card__body">
-                <p class="meta">WEB PLATFORM</p>
-                <h3 class="card__title">MediCare Dashboard</h3>
+                <p class="meta">UX RESEARCH · INTERACTION DESIGN</p>
+                <h3 class="card__title">Wellbeing Mode</h3>
                 <p class="card__text">
-                  Created an intuitive healthcare dashboard that reduced patient data lookup time by
-                  60% for medical professionals.
+                  Designed a calm, system level wellbeing feature that supports healthier work routines through subtle reminders, user control and minimal interruption.
                 </p>
-                <a class="link" href="casestudie2.html">
+                <a class="link" href="casestudy2.html">
                   View Case Study <span aria-hidden="true">→</span>
                 </a>
               </div>
@@ -148,28 +196,25 @@
 
             <!-- Card 3 -->
             <article class="card">
-              <a class="card__thumb card__thumb--sand" href="#" aria-label="View Artisan case study">
-                <div class="thumb-ui thumb-ui--sand">
-                  <div class="thumb-ui__frame">
-                    <div class="thumb-ui__frameTop"></div>
-                    <div class="thumb-ui__frameGrid">
-                      <div class="thumb-ui__avatar"></div>
-                      <div class="thumb-ui__chips">
-                        <div></div>
-                        <div></div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </a>
+              <a class="card__thumb card__thumb--light"
+              href="casestudy3.html"
+              aria-label="View SVEN case study">
+           
+
+              <div class="project-image">
+                <img src="Img/foodfinder.jpg" alt="Foodfinder">
+              </div>
+            
+           
+           </a>
 
               <div class="card__body">
-                <p class="meta">UX RESEARCH</p>
-                <h3 class="card__title">Wellbeing Mode</h3>
+                <p class="meta">UX/UI · FRONT-END</p>
+                <h3 class="card__title">Food Finder</h3>
                 <p class="card__text">
-                  Explored how low-intrusive system support can improve focus and digital wellbeing through user research, prototyping, and usability testing.
+                  A responsive restaurant-finding experience shaped by user research and built to help people make quicker lunch decisions.
                 </p>
-                <a class="link" href="casestudie3.html">
+                <a class="link" href="casestudy3.html">
                   View Case Study <span aria-hidden="true">→</span>
                 </a>
               </div>
@@ -181,32 +226,29 @@
       <!-- ABOUT -->
       <section class="section section--tint" id="about">
         <div class="container about">
-          <div class="about__media" aria-hidden="true">
-            <div class="about__art">
-              <div class="about__circle"></div>
-              <div class="about__base"></div>
-              <div class="about__accent"></div>
-            </div>
+          <div class="about__media">
+            <img
+              src="Img/portfolio_img.png"
+              alt="Maria Alnaser"
+              class="about__photo"
+            >
           </div>
 
           <div class="about__content">
             <p class="kicker">ABOUT ME</p>
-            <h2 class="section__title">Thoughtful design, grounded in research</h2>
+            <h2 class="section__title">Design with purpose</h2>
             <p class="copy">
-              I’m a UX designer blending discovery research with interaction design and visual
-              systems. I partner with product and engineering to ship clear, accessible experiences.
-            </p>
+              I’m an interaction designer who enjoys understanding why people get stuck and what can make an experience feel clearer and easier to use. I like turning those insights into thoughtful interactions that feel simple and intentional.            </p>
             <p class="copy">
-              My approach is simple: understand people deeply, prototype early, test often, and
-              refine until the experience feels effortless.
-            </p>
+              For me, good design is not about adding more. It is about knowing what matters, what can be simplified, and what helps people move through an experience with less friction.            </p>
 
             <div class="chips" aria-label="Skills">
-              <span class="chip">UX Design</span>
-              <span class="chip">Content Strategy</span>
-              <span class="chip">Design Systems</span>
+              <span class="chip">User Research</span>
+              <span class="chip">Interaction Design</span>
+              <span class="chip">Usability Testing</span>
+              <span class="chip"> UI Design </span>
               <span class="chip">Prototyping</span>
-              <span class="chip">Mentoring</span>
+              
             </div>
           </div>
         </div>
@@ -239,7 +281,7 @@
                 </svg>
               </div>
               <h3 class="step__title">Discover</h3>
-              <p class="step__text">Conduct user research through interviews and usability testing to understand real needs and behaviors.</p>
+              <p class="step__text">Understand the people, context and problem before thinking about solutions.</p>
             </div>
 
             <div class="step">
@@ -260,7 +302,7 @@
                 </svg>
               </div>
               <h3 class="step__title">Define</h3>
-              <p class="step__text">Translate research findings into clear problem statements and design goals.</p>
+              <p class="step__text">Turn research into clear priorities, design goals and questions worth solving.</p>
             </div>
 
             <div class="step">
@@ -282,7 +324,7 @@
                 </svg>
               </div>
               <h3 class="step__title">Design</h3>
-              <p class="step__text">Develop user flows, wireframes, and interactive prototypes grounded in research insights.</p>
+              <p class="step__text">Explore flows, wireframes and prototypes that translate insights into interaction.</p>
             </div>
 
             <div class="step">
@@ -310,7 +352,7 @@
                 </svg>
               </div>
               <h3 class="step__title">Validate</h3>
-              <p class="step__text">Test solutions with users and iterate based on feedback to improve usability.</p>
+              <p class="step__text">Test early, challenge assumptions and refine based on real feedback.</p>
             </div>
 
             <div class="step">
@@ -338,7 +380,7 @@
                 </svg>
               </div>
               <h3 class="step__title">Deliver</h3>
-              <p class="step__text">Deliver development ready designs and support implementation.</p>
+              <p class="step__text">Prepare clear, consistent designs that can move confidently into development.</p>
             </div>
           </div>
         </div>

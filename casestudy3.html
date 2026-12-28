@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wellbeing Mode — UX Case Study | Maria Alnaser</title>
+  <meta name="description" content="UX case study by Maria Alnaser." />
+
+  <!-- Same typography as your landing page -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+  href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+  rel="stylesheet"
+/>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a href="index.html" class="site-logo">MARIA ALNASER</a>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <span class="nav__bars" aria-hidden="true"></span>
+          <span class="sr-only">Open menu</span>
+        </button>
+
+        <ul class="nav__menu" id="navMenu">
+          <li><a class="nav__link" href="index.html#work">Work</a></li>
+          <li><a class="nav__link" href="index.html#about">About</a></li>
+          <li><a class="nav__link" href="index.html#process">Process</a></li>
+          <li><a class="nav__link nav__cta" href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Optional reading progress bar (if you have JS for it) -->
+    <div class="progress" aria-hidden="true">
+      <div class="progress__bar" id="progressBar"></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- CASE STUDY HERO -->
+    <section class="cs-hero section">
+      <div class="container cs-hero__grid">
+        <div class="cs-hero__content">
+          
+
+          <!-- Replace project title -->
+          <h1 class="cs-hero__title">Food Finder</h1>
+
+          <!-- Replace intro -->
+          <p class="cs-hero__subtitle">
+            A responsive web experience designed to help people with limited lunch breaks quickly find nearby restaurants that match their preferences.</p>
+
+          <!-- Quick meta cards -->
+          <dl class="cs-meta">
+            <div class="cs-meta__item">
+              <dt>Role</dt>
+              <dd>UX/UI Designer <br>
+                Front-end Developer</dd>
+            </div>
+            <div class="cs-meta__item">
+              <dt>Timeline</dt>
+              <dd>21 Weeks · Spring 2023 </dd>
+            </div>
+            <div class="cs-meta__item">
+              <dt>Platform</dt>
+              <dd>Responsive Web</dd>
+            </div>
+            <div class="cs-meta__item">
+              <dt>Tools</dt>
+              <dd>HTML · CSS · JavaScript <br> JSON · XML</dd>
+            </div>
+          </dl>
+
+          <div class="cs-hero__actions">
+            <a class="btn btn--primary" href="#solution">Jump to Solution</a>
+            <a class="btn btn--outline" href="index.html#work">Back to Work</a>
+          </div>
+        </div>
+
+        <!-- Hero visual placeholder -->
+        <div class="cs-hero__visual">
+          <img
+            src="Img/foodfinder.jpg"
+            alt="SVEN strength testing application"
+            class="cs-hero__image"
+          >
+        </div>
+    </section>
+
+    <!-- MAIN LAYOUT: TOC + CONTENT -->
+    <section class="cs">
+      <div class="container cs__grid">
+
+        <!-- STICKY TOC -->
+        <aside class="cs__toc" aria-label="On this page">
+          <div class="toc">
+            <p class="toc__title">On this page</p>
+        
+            <a class="toc__link" href="#overview">Overview</a>
+          <a class="toc__link" href="#problem">Problem & Goals</a>
+          <a class="toc__link" href="#research">Research & Insights</a>
+          <a class="toc__link" href="#requirements">Product Requirements</a>
+          <a class="toc__link" href="#development">Design & Development</a>
+          <a class="toc__link" href="#solution">Final Solution</a>
+          <a class="toc__link" href="#reflection">Reflection</a>
+        
+            <div class="toc__actions">
+              <a class="pillbtn pillbtn--gold" href="index.html#work">
+                <span class="pillbtn__icon" aria-hidden="true">←</span>
+                Back to Work
+              </a>
+            </div>
+          </div>
+        </aside>
+
+        
+        
+      
+      
+
+
+        <!-- CONTENT -->
+        <article class="cs__content">
+
+          <!-- OVERVIEW -->
+          <section class="cs-block" id="overview" data-section>
+            <h2 class="cs-h2">Overview</h2>
+            <p class="cs-p">
+              Food Finder is a responsive web project designed for people who regularly eat lunch out but have limited time to decide where to go. The experience helps users discover nearby restaurants and compare options based on factors such as food type, price, dietary needs and walking distance.
+
+The project combined user research, UX/UI design and front-end development. Research findings were used to define the product requirements and shape the experience, from restaurant categories and search to filtering and weekly lunch planning.
+            </p>
+
+            <div class="cs-cards">
+              <div class="cs-card">
+                <p class="cs-card__kicker">Context</p>
+                <p class="cs-card__text">University group project  
+               <br>
+               · Responsive web</p>
+              </div>
+              <div class="cs-card">
+                <p class="cs-card__kicker">Users</p>
+                <p class="cs-card__text">Students & working professionals<br>
+                Regular lunch-goers<br>Time-limited lunch breaks</p>
+              </div>
+              <div class="cs-card">
+                <p class="cs-card__kicker">My Contribution</p>
+                <p class="cs-card__text"> UX/UI design, Interface structure, Front-end development ideation, User research.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- PROBLEM -->
+          <section class="cs-block" id="problem" data-section>
+            <h2 class="cs-h2">Problem</h2>
+            <p class="cs-p">
+              People with limited lunch breaks often spend unnecessary time deciding where to eat and searching for nearby restaurants. Important information such as price, food type, dietary options and walking distance is not always easy to compare quickly, making the decision more time consuming than it needs to be
+            </p>
+
+            <div class="cs-quote">
+            <p>How might we help people with limited lunch breaks quickly find nearby restaurants that match their preferences and needs?</p>
+              
+          </div>
+          </section>
+
+          <!-- GOALS & CONSTRAINTS -->
+          <section class="cs-block" id="goals" data-section>
+            <h2 class="cs-h2">Goals & Design Context</h2>
+
+            <div class="cs-solution">
+              <div class="cs-solution__panel">
+                <h3 class="cs-h3">Goals</h3>
+                <p class="cs-p muted">Make lunch decisions faster and easier </p>
+                <ul class="cs-bullets">
+                  <li>Help users quickly discover nearby restaurants</li>
+                  <li>Make important restaurant information easy to compare</li>
+                  <li>Support planning across the working week</li>
+                </ul>
+              </div>
+
+              <div class="cs-solution__panel">
+                <h3 class="cs-h3">WEB CONTEXT</h3>
+                <p class="cs-p muted">Responsive restaurant discovery website</p>
+                <ul class="cs-bullets">
+                  <li>Dynamic restaurant data</li>
+                  <li>Search, categories and preference-based suggestions</li>
+                  <li>“Slumpa” feature for spontaneous restaurant discovery</li>
+                </ul>
+              </div>
+
+              <div class="cs-solution__panel">
+                <h3 class="cs-h3">Design Focus</h3>
+                <p class="cs-p muted">Support quick, informed decisions</p>
+                <ul class="cs-bullets">
+                  <li>Clear food categories and navigation</li>
+                  <li>Visible price, dietary and location information</li>
+                  <li>Keep the experience simple during limited lunch breaks</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- RESEARCH -->
+          <section class="cs-block" id="research" data-section>
+            <h2 class="cs-h2">Research</h2>
+            <p class="cs-p">
+              To understand what matters most when choosing a lunch restaurant, we conducted structured interviews with 15 participants and complemented them with observations during lunchtime in central Växjö.
+
+              The research focused on three main questions: how much people were willing to spend on lunch, what types of food they preferred, and which factors influenced their restaurant choice.
+            </p>
+
+            <div class="cs-list">
+              <div class="cs-list__item">
+                <span class="cs-dot" aria-hidden="true"></span>
+                <div>
+                  <h3 class="cs-h3">Method</h3>
+                  <p class="cs-p muted">Structured Interviews & Observations
+                  <br>We conducted structured interviews with 15 participants to understand their lunch habits, preferences and decision-making factors. We also carried out observations during lunchtime in central Växjö to better understand the target group and the context in which restaurant choices were made.
+                  </p>
+                </div>
+              </div>
+
+              <h3 class="research-results-title">Research Results</h3>
+
+              
+
+
+
+              <div class="cs-image-grid">
+                <figure>
+                  <img
+                    src="Img/food preferences.png"
+                    alt="Wireframe: key screen 1"
+                    loading="lazy"
+                  />
+                  <figcaption class="cs-caption"> <div class="mockup-caption">
+                    <h4>Food Preferences</h4>
+                    <p>
+                      Thai and Japanese food were among the most preferred options,
+                      highlighting the importance of browsing restaurants by cuisine.
+                    </p>
+                  </div> </figcaption>
+                </figure>
+  
+                <figure>
+                  <img
+                    src="Img/budget.png"
+                    alt="Wireframe: key screen 2"
+                    loading="lazy"
+                  />
+                  <figcaption class="cs-caption"><div class="mockup-caption">
+                    <h4>Lunch Budget</h4>
+                    80% of participants were willing to spend between 100–150 SEK,
+                    making clear price information an important part of the experience.
+                    </p>
+                  </div>
+                </figcaption>
+                </figure>
+              </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              
+
+            <section class="cs-block" id="ideation" data-section>
+              <h2 class="cs-h2">Key Insights</h2>
+              
+              <div class="cs-cards">
+                <div class="cs-card">
+                  <p class="cs-card__kicker">PRICE & BUDGET</p>
+                  <p class="cs-card__text">
+                    Most participants were willing to spend 100–150 SEK on lunch, making clear price information important when comparing restaurants.
+  
+                  </p>
+                </div>
+                <div class="cs-card">
+                  <p class="cs-card__kicker">FOOD PREFERENCES</p>
+                  <p class="cs-card__text">
+                    Participants showed clear preferences for different cuisines, which supported organizing restaurants into easy-to-browse food categories.
+                  </p>
+
+                </div>
+                <div class="cs-card">
+                  <p class="cs-card__kicker">PRACTICAL DECISION FACTORS</p>
+                  <p class="cs-card__text">Walking distance, vegetarian options and allergen information influenced restaurant choice and needed to be visible before users made a decision.</p>
+                </div>
+              </div>
+            
+
+
+            </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              
+
+             
+
+
+                  
+
+
+                
+
+            <!-- Optional research image space -->
+            
+               
+
+          <!-- requirements -->
+          <section class="cs-block" id="requirements" data-section>
+            <h2 class="cs-h2">Product Requirements</h2>
+          
+            <p class="cs-p">
+              The research findings were translated into a set of requirements
+              that guided both the design and development of Food Finder.
+            </p>
+          
+            <div class="cs-cards">
+          
+              <div class="cs-card">
+                <p class="cs-card__kicker">QUICK DISCOVERY</p>
+                <p class="cs-card__text">
+                  Help users quickly find nearby lunch options through search,
+                  food categories and random discovery.
+                </p>
+              </div>
+          
+              <div class="cs-card">
+                <p class="cs-card__kicker">RELEVANT INFORMATION</p>
+                <p class="cs-card__text">
+                  Make price, walking distance, dietary options and other
+                  useful restaurant information easy to compare.
+                </p>
+              </div>
+          
+              <div class="cs-card">
+                <p class="cs-card__kicker">FLEXIBLE PLANNING</p>
+                <p class="cs-card__text">
+                  Support both spontaneous lunch decisions and planning
+                  preferences across the working week.
+                </p>
+              </div>
+          
+            </div>
+          </section>
+
+          
+
+
+
+
+
+
+<!-- DESIGN & DEVELOPMENT -->
+<section class="cs-block" id="development" data-section>
+
+  <h2 class="cs-h2">Design & Development</h2>
+
+  <p class="cs-p">
+    The interface was developed iteratively, moving from early design
+    decisions into a responsive web implementation. The focus was on
+    keeping search, categories and restaurant discovery clear and
+    accessible across different screen sizes.
+  </p>
+
+
+  <!-- PROJECT SCREENS -->
+  <div class="cs-image-grid">
+
+    <figure>
+      <img
+        src="Img/webb.png"
+        alt="Food Finder desktop experience"
+        loading="lazy"
+      />
+
+      <figcaption class="cs-caption">
+        <div class="mockup-caption">
+          <h4>Restaurant Discovery</h4>
+          <p>
+            Search, food categories and restaurant options were organized
+            to support quick lunch decisions.
+          </p>
+        </div>
+      </figcaption>
+    </figure>
+
+
+    <figure>
+      <img
+        src="Img/mobile.png"
+        alt="Food Finder mobile experience"
+        loading="lazy"
+      />
+
+      <figcaption class="cs-caption">
+        <div class="mockup-caption">
+          <h4>Responsive Experience</h4>
+          <p>
+            The interface adapts across desktop and mobile while keeping
+            the main discovery features easy to access.
+          </p>
+        </div>
+      </figcaption>
+    </figure>
+
+  </div>
+
+
+  <!-- LIVE WEBSITE -->
+  <a
+    class="project-link"
+    href="PUT-YOUR-WEBSITE-LINK-HERE"
+    target="_blank"
+    rel="noopener noreferrer">
+    View Live Website <span aria-hidden="true">↗</span>
+  </a>
+
+
+  <!-- TECHNICAL FOCUS -->
+  <h3 class="cs-subheading user-testing__title">
+    Technical Focus
+  </h3>
+
+  <div class="user-testing__grid">
+
+    <div class="cs-card">
+      <p class="cs-card__kicker">HTML & CSS</p>
+      <p class="cs-card__text">
+        Built the structure and responsive visual layout across
+        desktop and mobile.
+      </p>
+    </div>
+
+    <div class="cs-card">
+      <p class="cs-card__kicker">JAVASCRIPT</p>
+      <p class="cs-card__text">
+        Added interactive functionality for search, navigation
+        and restaurant discovery.
+      </p>
+    </div>
+
+    <div class="cs-card">
+      <p class="cs-card__kicker">JSON & XML</p>
+      <p class="cs-card__text">
+        Worked with structured data to organize and present
+        restaurant information.
+      </p>
+    </div>
+
+    <div class="cs-card">
+      <p class="cs-card__kicker">RESPONSIVE DESIGN</p>
+      <p class="cs-card__text">
+        Adapted the experience to remain usable across
+        different screen sizes.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+
+          <!-- FINAL SOLUTION -->
+          <section class="cs-block" id="solution" data-section>
+
+            <h2 class="cs-h2">Final Solution</h2>
+          
+            <p class="cs-p">
+              The final experience combines restaurant discovery, relevant
+              information and flexible ways of choosing lunch within one
+              responsive website.
+            </p>
+          
+            <div class="cs-solution">
+          
+              <div class="cs-solution__panel">
+                <h3 class="cs-h3">QUICK DISCOVERY</h3>
+                <p class="cs-p muted">
+                  Users can search, browse food categories or use random
+                  discovery when they are unsure what to choose.
+                </p>
+              </div>
+          
+              <div class="cs-solution__panel">
+                <h3 class="cs-h3">USEFUL INFORMATION</h3>
+                <p class="cs-p muted">
+                  Price, dietary options and location information help users
+                  compare restaurants more efficiently.
+                </p>
+              </div>
+          
+              <div class="cs-solution__panel">
+                <h3 class="cs-h3">RESPONSIVE EXPERIENCE</h3>
+                <p class="cs-p muted">
+                  The interface supports restaurant discovery across desktop
+                  and mobile devices.
+                </p>
+              </div>
+          
+            </div>
+          
+          </section>
+          
+          <!-- OUTCOMES -->
+
+
+
+<!-- REFLECTION -->
+<section class="cs-block" id="reflection" data-section>
+
+  <h2 class="cs-h2">Reflection</h2>
+
+  <p class="cs-p">
+    Food Finder gave me early experience connecting user research
+    with both interface design and front-end development. It showed
+    me how research findings can be translated into concrete product
+    requirements and functionality.
+  </p>
+
+  <p class="cs-p">
+    Working across both design and implementation also helped me understand how technical possibilities and limitations can influence interaction decisions.
+
+  </p>
+
+  <p class="cs-p">
+    The group setting strengthened my collaboration and communication skills as well. Coordinating design and development decisions, sharing responsibilities and aligning throughout the project taught me the importance of clear communication when different skills and perspectives come together.
+  </p>
+
+</section>
+<!-- NEXT PROJECT -->
+<section class="cs-block">
+  <h2 class="cs-h2">Next Case Study</h2>
+
+  <p class="cs-p">
+    Explore another project.
+  </p>
+
+  <div class="cs-nav">
+    <a class="link" href="index.html#work">
+      ← Back to Work
+    </a>
+
+    <a class="btn btn--outline" href="casestudie2.html">
+      Next Case Study →
+    </a>
+  </div>
+</section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wellbeing Mode — UX Case Study | Maria Alnaser</title>
+  <meta name="description" content="UX case study by Maria Alnaser." />
+
+  <!-- Same typography as your landing page -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+  href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+  rel="stylesheet"
+/>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a href="index.html" class="site-logo">MARIA ALNASER</a>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <span class="nav__bars" aria-hidden="true"></span>
+          <span class="sr-only">Open menu</span>
+        </button>
+
+        <ul class="nav__menu" id="navMenu">
+          <li><a class="nav__link" href="index.html#work">Work</a></li>
+          <li><a class="nav__link" href="index.html#about">About</a></li>
+          <li><a class="nav__link" href="index.html#process">Process</a></li>
+          <li><a class="nav__link nav__cta" href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Optional reading progress bar (if you have JS for it) -->
+    <div class="progress" aria-hidden="true">
+      <div class="progress__bar" id="progressBar"></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- CASE STUDY HERO -->
+    <section class="cs-hero section">
+      <div class="container cs-hero__grid">
+        <div class="cs-hero__content">
+          
+
+          <!-- Replace project title -->
+          <h1 class="cs-hero__title">Wellbeing Mode</h1>
+
+          <!-- Replace intro -->
+          <p class="cs-hero__subtitle">
+            A calm, system-level wellbeing feature designed to support healthier work routines with minimal interruption.</p>
+
+          <!-- Quick meta cards -->
+          <dl class="cs-meta">
+            <div class="cs-meta__item">
+              <dt>Role</dt>
+              <dd>Interaction Designer</dd>
+            </div>
+            <div class="cs-meta__item">
+              <dt>Timeline</dt>
+              <dd>20 Weeks . Autumn 2025</dd>
+            </div>
+            <div class="cs-meta__item">
+              <dt>Platform</dt>
+              <dd>Desktop Feature</dd>
+            </div>
+            <div class="cs-meta__item">
+              <dt>Tools</dt>
+              <dd>Figma · Paper Prototyping</dd>
+            </div>
+          </dl>
+
+          <div class="cs-hero__actions">
+            <a class="btn btn--primary" href="#solution">Jump to Solution</a>
+            <a class="btn btn--outline" href="index.html#work">Back to Work</a>
+          </div>
+        </div>
+
+        <!-- Hero visual placeholder -->
+        <div class="cs-hero__visual">
+          <img
+            src="Img/casestudy2_.png"
+            alt="SVEN strength testing application"
+            class="cs-hero__image"
+          >
+        </div>
+    </section>
+
+    <!-- MAIN LAYOUT: TOC + CONTENT -->
+    <section class="cs">
+      <div class="container cs__grid">
+
+        <!-- STICKY TOC -->
+        <aside class="cs__toc" aria-label="On this page">
+          <div class="toc">
+            <p class="toc__title">On this page</p>
+        
+            <a class="toc__link" href="#overview">Overview</a>
+            <a class="toc__link" href="#problem">Problem & Goals</a>
+            <a class="toc__link" href="#research">Research & Insights</a>
+            <a class="toc__link" href="#ideation">Ideation</a>
+            <a class="toc__link" href="#low-fidelity">Low-Fidelity Prototype</a>
+            <a class="toc__link" href="#testing">User Testing</a>
+            <a class="toc__link" href="#mockups">Mockups</a>
+            <a class="toc__link" href="#solution">Final Solution</a>
+            <a class="toc__link" href="#reflection">Reflection</a>
+        
+            <div class="toc__actions">
+              <a class="pillbtn pillbtn--gold" href="index.html#work">
+                <span class="pillbtn__icon" aria-hidden="true">←</span>
+                Back to Work
+              </a>
+            </div>
+          </div>
+        </aside>
+
+
+        
+      
+      
+
+
+        <!-- CONTENT -->
+        <article class="cs__content">
+
+          <!-- OVERVIEW -->
+          <section class="cs-block" id="overview" data-section>
+            <h2 class="cs-h2">Overview</h2>
+            <p class="cs-p">
+              Wellbeing Mode is an independent UX project exploring how digital wellbeing support can fit naturally into computer-based work. The concept uses subtle reminders for hydration, movement and eye rest, designed as part of the operating system’s quick settings to reduce reliance on separate wellness apps. I led the full design process independently, from problem framing and research to ideation, prototyping and user testing.
+            </p>
+
+            <div class="cs-cards">
+              <div class="cs-card">
+                <p class="cs-card__kicker">Context</p>
+                <p class="cs-card__text">Independent academic project <br>
+                  Digital wellbeing & interaction design<br> Designed for computer-based work</p>
+              </div>
+              <div class="cs-card">
+                <p class="cs-card__kicker">Users</p>
+                <p class="cs-card__text">Office workers aged 25–45<br>
+                  Digital & hybrid work environments <br> Screen-intensive daily routines</p>
+              </div>
+              <div class="cs-card">
+                <p class="cs-card__kicker">My Contribution</p>
+                <p class="cs-card__text"> Led the full design process independently, from problem framing and research to ideation, prototyping, user testing and final interaction design.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- PROBLEM -->
+          <section class="cs-block" id="problem" data-section>
+            <h2 class="cs-h2">Problem</h2>
+            <p class="cs-p">
+              Screen-intensive workdays can make it difficult for office workers to maintain basic wellbeing routines such as staying hydrated, moving regularly and taking short breaks. At the same time, standalone wellness tools can add another layer of effort through extra interaction, notifications and settings. The challenge was therefore not simply to introduce more reminders, but to explore how wellbeing support could fit into the workday without becoming another source of interruption.
+            </p>
+
+            <div class="cs-quote">
+            <p>How might we help office workers maintain healthy routines through simple, integrated digital experiences that fit naturally into their workflow? </p>
+              
+          </div>
+          </section>
+
+          <!-- GOALS & CONSTRAINTS -->
+          <section class="cs-block" id="goals" data-section>
+            <h2 class="cs-h2">Goals & Design Context</h2>
+
+            <div class="cs-solution">
+              <div class="cs-solution__panel">
+                <h3 class="cs-h3">Goals</h3>
+                <p class="cs-p muted">Support healthy routines during focused work </p>
+                <ul class="cs-bullets">
+                  <li>Encourage hydration, movement and eye rest</li>
+                  <li>Fit naturally into everyday computer-based work</li>
+                  <li>Avoid adding another task to manage</li>
+                </ul>
+              </div>
+
+              <div class="cs-solution__panel">
+                <h3 class="cs-h3">SYSTEM CONTEXT</h3>
+                <p class="cs-p muted">Integrated into the desktop environment</p>
+                <ul class="cs-bullets">
+                  <li>Accessed through Quick Settings</li>
+                  <li>System-level wellbeing concept</li>
+                  <li>Simple reminder interactions during work</li>
+                </ul>
+              </div>
+
+              <div class="cs-solution__panel">
+                <h3 class="cs-h3">Design Focus</h3>
+                <p class="cs-p muted">Calm, low-interruption interaction</p>
+                <ul class="cs-bullets">
+                  <li>“Done” or “Remind me later”</li>
+                  <li>Minimal configuration and user control</li>
+                  <li>Short, clear reminders with icons</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- RESEARCH -->
+          <section class="cs-block" id="research" data-section>
+            <h2 class="cs-h2">Research</h2>
+            <p class="cs-p">
+              To understand the problem space before designing a solution, I explored the everyday challenges office workers face in maintaining healthy routines during screen-intensive workdays.
+            </p>
+
+            <div class="cs-list">
+              <div class="cs-list__item">
+                <span class="cs-dot" aria-hidden="true"></span>
+                <div>
+                  <h3 class="cs-h3">Method</h3>
+                  <p class="cs-p muted">Persona, Empathy Map & 5 Whys
+                    <br> These methods helped me examine users’ goals, frustrations and underlying barriers around attention, workload and digital wellbeing.</p>
+                </div>
+              </div>
+
+                <div class="cs-list">
+                  <div class="cs-list__item">
+                    <span class="cs-dot" aria-hidden="true"></span>
+                    <div>
+                <h3 class="cs-h3">Empathy Map</h3>
+                
+              </div>
+            </div>
+
+            <div class="research-visual">
+              <img
+                src="Img/Empathy_map.png"
+                alt="Empathy map exploring office workers' thoughts, behaviours and frustrations around digital wellbeing"
+              >
+            
+              <div class="cs-caption">
+                <p>
+                  The empathy map highlighted tensions between productivity, workload and maintaining healthy routines during the workday.
+                </p>
+              </div>
+            </div>
+
+            <section class="cs-block" id="ideation" data-section>
+              <h2 class="cs-h2">Key Insights</h2>
+              
+              <div class="cs-cards">
+                <div class="cs-card">
+                  <p class="cs-card__kicker">Support, not pressure</p>
+                  <p class="cs-card__text">Wellbeing support should feel encouraging and non-intrusive rather than demanding or guilt-based.
+  
+                  </p>
+                </div>
+                <div class="cs-card">
+                  <p class="cs-card__kicker">Reduce effort</p>
+                  <p class="cs-card__text">Users should not have to manage another complex wellness tool alongside their existing workload.
+                  </p>
+                </div>
+                <div class="cs-card">
+                  <p class="cs-card__kicker">Fit the existing workflow</p>
+                  <p class="cs-card__text">Support should be lightweight and integrated into the digital environment users already work in.</p>
+                </div>
+              </div>
+              <div class="research-opportunity">
+                <h3 class="cs-h3">Design Opportunity</h3>
+              
+                <p class="cs-p">
+                  Explore a simple, integrated form of wellbeing support that encourages hydration,
+                  movement and short breaks while preserving focus and user control.
+                </p>
+              </div>
+
+
+            </section>
+
+
+
+
+
+
+
+
+
+
+
+              
+
+             
+
+
+                  
+
+
+                
+
+            <!-- Optional research image space -->
+            
+               
+
+          <!-- IDEATION -->
+          <section class="cs-block" id="ideation" data-section>
+            <h2 class="cs-h2">Ideation</h2>
+            <p class="cs-p">
+              Building on the research insights, I explored multiple ways to support wellbeing without adding another demanding tool to the workday. The brainstorming phase focused on how reminders could feel subtle, lightweight and integrated into environments people already use.
+            </p>
+
+            <figure class="ideation-visual">
+              <img
+                src="Img/brainstorming.png"
+                alt="Brainstorming board exploring different wellbeing reminder concepts">
+          
+             
+            </figure>
+
+
+            <div class="cs-cards">
+              <div class="cs-card">
+                <p class="cs-card__kicker">Explored</p>
+                <p class="cs-card__text">Brainstormed different integration possibilities and explored how wellbeing reminders could appear within familiar work tools such as Teams or Calendar.
+
+                </p>
+              </div>
+              <div class="cs-card">
+                <p class="cs-card__kicker">CONCEPT SHIFT</p>
+                <p class="cs-card__text">The concept shifted from  reminders within individual apps to a system-level Wellbeing Mode so support could remain available regardless of which application the user was working in.
+                </p>
+              </div>
+              <div class="cs-card">
+                <p class="cs-card__kicker">WHAT I TOOK FORWARD</p>
+                <p class="cs-card__text">I narrowed the concept around three principles: subtle prompts, minimal interaction and user control. These became the foundation for the next prototyping stage.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- low-fidelity -->
+          <section class="cs-block" id="low-fidelity" data-section>
+            <h2 class="cs-h2">Low-fidelity Prototype</h2>
+            <p class="cs-p">
+              Before moving into visual design, I created a low-fidelity paper prototype to explore the core interaction flow and test how users could activate, customize and respond to Wellbeing Mode.
+
+The prototype focused on accessibility, reminder preferences and user control without introducing unnecessary visual detail.
+            </p>
+
+            <div class="cs-image-grid">
+              <figure>
+                <img
+                  src="Img/wellbeing_low_fi_flow.png"
+                  alt="Wireframe: key screen 1"
+                  loading="lazy"
+                />
+                <figcaption class="cs-caption"> <div class="mockup-caption">
+                  <h4>Core Interaction Flow</h4>
+                  <p>
+                    Early paper screens exploring how users access Wellbeing Mode and interact with the feature.
+                  </p>
+                </div> </figcaption>
+              </figure>
+
+              <figure>
+                <img
+                  src="Img/wellbeing_low_fi_settings.png"
+                  alt="Wireframe: key screen 2"
+                  loading="lazy"
+                />
+                <figcaption class="cs-caption"><div class="mockup-caption">
+                  <h4>Settings & Preferences</h4>
+                  Exploring reminder timing, visual style and the level of control users have over the experience.
+                  </p>
+                </div>
+              </figcaption>
+              </figure>
+            </div>
+          </section>
+
+
+          <section class="cs-block" id="testing">
+            <h2 class="cs-h2">User Testing</h2>
+          
+            <p class="cs-p">
+              I tested the low-fidelity prototype with four office workers using
+              the Think-Aloud method. Participants completed a simulated workday
+              scenario that included activating Wellbeing Mode, adjusting
+              preferences and responding to wellbeing reminders.
+            </p>
+          
+            <h3 class="cs-subheading user-testing__title">Key Findings</h3>
+          
+            <div class="user-testing__grid">
+          
+              <div class="cs-card">
+                <p class="cs-card__kicker">Clear & Accessible</p>
+                <p class="cs-card__text">
+                  Participants found Wellbeing Mode easy to locate and activate
+                  through Quick Settings.
+                </p>
+              </div>
+          
+              <div class="cs-card">
+                <p class="cs-card__kicker">User Control Matters</p>
+                <p class="cs-card__text">
+                  “Done” and “Remind me later” helped reminders feel supportive
+                  rather than disruptive.
+                </p>
+              </div>
+          
+              <div class="cs-card">
+                <p class="cs-card__kicker">Keep It Simple</p>
+                <p class="cs-card__text">
+                  Participants preferred minimal customization instead of a
+                  feature-rich settings experience.
+                </p>
+              </div>
+          
+              <div class="cs-card">
+                <p class="cs-card__kicker">Short & Clear Reminders</p>
+                <p class="cs-card__text">
+                  Short text with clear icons was preferred over subtle screen
+                  color changes. Hydration, movement and eye rest were considered
+                  sufficient as the three core reminders.
+                </p>
+              </div>
+          
+            </div>
+          </section>
+
+
+
+
+
+
+
+
+
+          <!-- MOCKUPS -->
+          <section class="cs-block" id="mockups" data-section>
+            <h2 class="cs-h2">Mockups</h2>
+            <p class="cs-p">
+              Based on insights from the low-fidelity prototype and user testing, I refined Wellbeing Mode into a high-fidelity concept focused on simplicity, user control and minimal interruption.
+
+The final prototype includes activation through Quick Settings, reminder preferences, wellbeing prompts and clear response options such as “Done” and “Remind me later.”
+            </p>
+            
+
+            <div class="cs-image-grid wellbeing-mockups">
+              <figure>
+                <img
+                  src="Img/mockup1.png"
+                  alt="High fidelity mockup 1"
+                  loading="lazy"
+                />
+                <figcaption class="cs-caption">
+                  
+                  <h4>Quick Settings & Activation</h4>
+<p>
+  Wellbeing Mode is integrated into Quick Settings, making it easy to activate alongside familiar system controls.
+</p></figcaption>
+              </figure>
+
+              <figure>
+                <img
+                  src="Img/mockup2.png"
+                  alt="High fidelity mockup 2"
+                  loading="lazy"
+                />
+                <figcaption class="cs-caption"> <h4>Reminder Preferences</h4>
+                  <p>
+                    Users can choose their preferred reminder timing and decide whether to enable motivational messages after selecting “Done,” keeping the experience simple and flexible.
+                  </p></figcaption>
+              </figure>
+
+              <figure>
+                <img
+                  src="Img/mockup3.png"
+                  alt="High fidelity mockup 3"
+                  loading="lazy"
+                />
+                <figcaption class="cs-caption"> <h4>Reminder Interaction</h4>
+                  <p>
+                    Short prompts with “Done” and “Remind me later” give users control without interrupting their workflow.
+                  </p></figcaption>
+              </figure>
+
+              <figure>
+                <img
+                  src="Img/mockup4.png"
+                  alt="High fidelity mockup 4"
+                  loading="lazy"
+                />
+                <figcaption class="cs-caption"> <h4>Motivational Messages</h4>
+                  <p>
+                    After selecting “Done,” users can receive an optional motivational message that adds gentle encouragement without interrupting their workflow.
+                  </p></figcaption>
+              </figure>
+
+
+            </div>
+          </section>
+          
+
+          <!-- FINAL SOLUTION -->
+          <section class="cs-block" id="solution" data-section>
+            <h2 class="cs-h2">Final Solution</h2>
+          
+            <p class="cs-p">
+              Based on insights from user testing, the final concept brings wellbeing support directly into the operating system through a calm and lightweight experience designed to fit naturally into the workday.
+            </p>
+          
+            <div class="cs-solution">
+          
+              <div class="cs-solution__panel">
+                <h3 class="cs-h3">SYSTEM-LEVEL ACCESS</h3>
+                <p class="cs-p muted">
+                  Wellbeing Mode is available through Quick Settings, allowing users to activate and access the feature without relying on a separate application.
+                </p>
+              </div>
+          
+              <div class="cs-solution__panel">
+                <h3 class="cs-h3">CALM & FLEXIBLE REMINDERS</h3>
+                <p class="cs-p muted">
+                  Hydration, movement and eye-rest reminders use short text, clear icons and simple actions such as “Done” and “Remind me later.”                </p>
+              </div>
+          
+              <div class="cs-solution__panel">
+                <h3 class="cs-h3">MINIMAL USER CONTROL</h3>
+                <p class="cs-p muted">
+                  Users can adjust essential preferences such as snooze duration and motivational messages. A “Learn More” option provides additional context without adding complexity to the main experience. </p>
+              </div>
+          
+            </div>
+          </section>
+          
+          <!-- OUTCOMES -->
+
+
+
+<!-- REFLECTION -->
+<section class="cs-block" id="reflection" data-section>
+  <h2 class="cs-h2">Reflection</h2>
+
+  <p class="cs-p">
+    This project reinforced the importance of staying focused on the problem rather than becoming attached to an early solution. Moving from app-based reminders to a system-level concept showed me how research and iteration can significantly reshape a design direction.
+
+  </p>
+
+  <p class="cs-p">
+    Working independently across the full design process also strengthened my ability to make and justify design decisions. Testing the low-fidelity prototype challenged some of my initial assumptions and showed me that simplicity, user control and respect for users’ attention were more valuable than adding more features. 
+  </p>
+  <p class="cs-p">
+    The project also became a starting point for a deeper interest in digital wellbeing. I later explored this area further in my bachelor’s thesis using a Research-through-Design approach, investigating how qualities such as intrusiveness, calmness and control shape the experience of digital wellbeing support at work.
+  </p>
+
+  <a
+  class="thesis-link"
+  href="https://www.diva-portal.org/smash/record.jsf?dswid=91&pid=diva2%3A2100169"
+  target="_blank"
+  rel="noopener noreferrer"> Read my bachelor’s thesis <span aria-hidden="true">↗</span>
+</a>
+</section>
+
+
+<!-- NEXT PROJECT -->
+<section class="cs-block">
+  <h2 class="cs-h2">Next Case Study</h2>
+
+  <p class="cs-p">
+    Explore another project.
+  </p>
+
+  <div class="cs-nav">
+    <a class="link" href="index.html#work">
+      ← Back to Work
+    </a>
+
+    <a class="btn btn--outline" href="casestudie2.html">
+      Next Case Study →
+    </a>
+  </div>
+</section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
